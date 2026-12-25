@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>מילון הטיות – ערבית מדוברת</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="eyebrow">עברית · ערבית פלסטינית מדוברת</div>
+      <h1>מילון הטיות פעלים</h1>
+      <p class="subtitle">חיפוש פעלים וקבלת טבלאות הטיה מתוך המאגר המקורי.</p>
+    </header>
+
+    <section class="search-panel">
+      <label for="search">חיפוש לפי משמעות בעברית או לפי תעתיק</label>
+      <div class="search-row">
+        <input id="search" type="search" placeholder="למשל: ללכת, לאכול, לשתות…" autocomplete="off">
+        <button id="searchBtn">חפש</button>
+      </div>
+      <div class="hint">אפשר לחפש גם לפי שורש או תעתיק בערבית לטינית.</div>
+      <div id="status" class="status" role="status">טוען את רשימת הפעלים…</div>
+    </section>
+
+    <section id="resultsSection" class="results-section hidden">
+      <div class="section-heading">
+        <h2>תוצאות חיפוש</h2>
+        <span id="resultCount" class="count"></span>
+      </div>
+      <div id="results" class="results"></div>
+    </section>
+
+    <section id="detailSection" class="detail-section hidden">
+      <div class="detail-top">
+        <div>
+          <div class="eyebrow">פרטי הפועל</div>
+          <h2 id="detailTitle"></h2>
+          <div id="rootMeta" class="meta"></div>
+        </div>
+        <button id="backBtn" class="secondary">חזרה לתוצאות</button>
+      </div>
+      <div id="rootInfo" class="root-info"></div>
+      <div class="table-wrap">
+        <table id="conjugationTable">
+          <thead><tr id="tableHead"></tr></thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+      <section id="examplesSection" class="examples">
+        <h3>משפטים לדוגמה</h3>
+        <div id="examples"></div>
+      </section>
+      <div id="audioInfo" class="audio-info"></div>
+    </section>
+
+    <footer>
+      <span>הנתונים מתקבלים בזמן אמת משירות המאגר החיצוני.</span>
+      <span id="connection">בדיקת חיבור…</span>
+    </footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
